@@ -43,7 +43,7 @@ def verify_project_structure():
 
     # Check core files
     required_files = [
-        ("requirements.txt", "Dependencies list"),
+        ("pyproject.toml", "Project + dependencies (uv)"),
         ("config/settings.py", "Configuration settings"),
         ("src/agent/core.py", "Main agent implementation"),
         ("src/agent/tools.py", "Custom tools"),

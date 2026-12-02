@@ -246,6 +246,6 @@ if __name__ == "__main__":
     print("  pytest tests/test_agent.py -v")
 
     print("\nTo test the agent interactively:")
-    print("  python -c \"from src.agent.core import CustomerSupportAgent; agent = CustomerSupportAgent(); print(agent.query('What is CloudSync?'))\"")
+    print("  uv run python -c \"from src.agent.core import CustomerSupportAgent; agent = CustomerSupportAgent(); print(agent.query('What is CloudSync?'))\"")
 
     print("\nNote: Full agent testing requires OPENAI_API_KEY (default) or ANTHROPIC_API_KEY to be set")

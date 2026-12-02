@@ -6,13 +6,14 @@ Build an evaluation system for a customer support agent for CloudSync, a file sy
 
 ## Setup
 
-```bash
-# Create and activate virtual environment
-python -m venv venv
-source venv/bin/activate
+This project uses [uv](https://docs.astral.sh/uv/) and Python 3.15 (pinned in `.python-version`; uv downloads it automatically if you don't have it).
 
-# Install dependencies
-pip install -r requirements.txt
+```bash
+# Install uv if you don't have it
+curl -LsSf https://astral.sh/uv/install.sh | sh
+
+# Create .venv with Python 3.15 and install all dependencies (including dev/test)
+uv sync
 
 # Configure API keys in .env
 # We provide an OpenAI key (capped at $10) so you don't have to use your own.
@@ -20,13 +21,13 @@ pip install -r requirements.txt
 # Optional: swap in your own key or set LLM_MODEL=claude-3-5-haiku-20241022 with an ANTHROPIC_API_KEY
 
 # Verify setup
-python verify_setup.py
+uv run verify_setup.py
 
 # Generate test data from sample conversations in src/data/sample_conversations.json
-python run_sample_conversations.py --max-queries 5
+uv run run_sample_conversations.py --max-queries 5
 
 # OPTIONAL -- Try the agent to chat with it yourself
-python run_cli.py
+uv run run_cli.py
 ```
 
 ## The Challenge
