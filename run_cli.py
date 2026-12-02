@@ -100,7 +100,7 @@ class CloudSyncCLI:
             print(f"❌ Failed to initialize agent: {e}")
             print("\nMake sure you have:")
             print("  1. Set ANTHROPIC_API_KEY in your .env file")
-            print("  2. Installed all requirements: pip install -r requirements.txt")
+            print("  2. Installed all dependencies: uv sync")
             return False
 
     def set_customer(self, email: str):
